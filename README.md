@@ -16,9 +16,9 @@ In order to use this;
 ### 0a. Preparation for local development
 0. Create a [Github account](github.com)
 1. Install the required programs:
-  * [git](https://git-scm.com/install/)
-  * Install [Python](https://www.python.org/downloads/)
-  * Install [Visual Studio Code](https://code.visualstudio.com/download)
+   * [git](https://git-scm.com/install/)
+   * Install [Python](https://www.python.org/downloads/)
+   * Install [Visual Studio Code](https://code.visualstudio.com/download)
 2. Configure git to use your github account credentials
 3. Install the python dependencies: in a terminal type: `pip install uv`
 4. Clone the repository locally using the `git clone` command in your terminal
@@ -44,7 +44,3 @@ In order to use this;
 3. Let's create and solve a merge conflict!
 4. Create a new branch and let's create your first pull request!
 5. Let's make a new mistake, push it to the remote and undo it using `git revert`
-
-
-
-
